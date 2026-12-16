@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=CBA6F7&center=true&vCenter=true&width=900&lines=Beetle+Bot+-+Nirmal+Kasi+Rajan+P+-+Screenplay+writer+-+Occassional+Coder" alt="BeetleBot" />
+# Nirmal Kasi Rajan (BeetleBot)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/beetlebot)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/beetlebot)
